@@ -10,6 +10,7 @@
 |---|---|
 | Узнать, с какой версии доступен метод, где он работает и чем заменить устаревший API. Получать справку по событиям и системным перечислениям. | [`feature/api-status-events`](https://github.com/r-khusiainov/mcp-bsl-platform-context/tree/feature/api-status-events) |
 | Получить карточку по короткому имени типа. Например, `getMember("ДокументТабличнаяЧасть", "Количество")` сразу возвращает `Табличная часть.Количество`. | [`feature/type-name-resolution`](https://github.com/r-khusiainov/mcp-bsl-platform-context/tree/feature/type-name-resolution) |
+| Найти глобальное событие по точному имени, посмотреть условия препроцессора для разных клиентов и уточнить ограничения диалогов в `ПередНачаломРаботыСистемы`. Ветка включает доработки `feature/api-status-events`. | [`feature/startup-reference-0013-on-events`](https://github.com/r-khusiainov/mcp-bsl-platform-context/tree/feature/startup-reference-0013-on-events) |
 
 ## Обзор
 
